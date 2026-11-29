@@ -11,7 +11,7 @@
         "statusText": "STABLE_BUILD",
         "statusClass": "system-status online",
         "previewIcon": "fa-solid fa-laptop-code",
-        "price": "$10.00",
+        "price": "$25.00",
         "description": "This current website template with limited files. You are able to create more for your own use as long as you give credit.",
         "specs": [
             "Compatibility: HTML5, CSS, JS",
@@ -22,47 +22,26 @@
         "hidden": false
     },
     {
-        "title": "Retro Interface Module",
+        "title": "Textured line paper",
         "category": "UI Assets",
         "pricingType": "Paid",
         "version": "v1.0",
         "cardClass": "vendor-card tier-standard",
         "tagText": "ASSET_PACK",
         "tagClass": "vendor-tag asset-tag",
-        "tagIcon": "fa-solid fa-cubes",
+        "tagIcon": "fa-solid fa-images",
         "statusText": "READY_LO",
         "statusClass": "system-status online",
         "previewIcon": "fa-solid fa-palette",
-        "price": "$10.00",
+        "price": "$2.00",
         "description": "A comprehensive set of modular UI components, terminal windows, custom icons, and borders inspired by vintage technical aesthetics.",
         "specs": [
             "Format: .PNG Layered / Resources",
-            "Resolution: Vector Scaling Enabled"
+            "Architecture: Game Ready Textures"
         ],
-        "buttonText": "DOWNLOAD_STREAM",
+        "buttonText": "DOWNLOAD_TEXTURE",
         "buttonUrl": "#",
-        "hidden": true
-    },
-    {
-        "title": "Cybernetic Loop Array",
-        "category": "Audio",
-        "pricingType": "Free",
-        "version": "v1.0",
-        "cardClass": "vendor-card tier-free",
-        "tagText": "AUDIO_STEM",
-        "tagClass": "vendor-tag audio-tag",
-        "tagIcon": "fa-solid fa-wave-square",
-        "statusText": "OPEN_SOURCE",
-        "statusClass": "system-status archive",
-        "previewIcon": "fa-solid fa-music",
-        "price": "FREE",
-        "description": "An archive of seamless background tracks, synthesizer loops, and atmospheric texturing designed for menu systems and backdrops.",
-        "specs": [
-            "Format: High-Fidelity .WAV / .OGG",
-            "Licensing: Creative Commons CC-BY"
-        ],
-        "buttonText": "ACCESS_NODE",
-        "buttonUrl": "#",
-        "hidden": true
+        "hidden": false
     }
+    
 ]
