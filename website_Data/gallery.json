@@ -2,7 +2,7 @@
   {
     "id": "#VEC-001",
     "title": "Sisters of fae",
-    "type": "PNG Image",
+    "type": "JPEG Image",
     "image": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/83a38c0b66e4f9dcd4e61423d11db8b1200b3676/art/elvish_by_shadowmutt17_ddrfogv-pre.jpg",
     "adult": false,
     "ai": false
@@ -10,7 +10,7 @@
   {
     "id": "#VEC-002",
     "title": "Multi Personality",
-    "type": "PNG Image",
+    "type": "JPEG Image",
     "image": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/83a38c0b66e4f9dcd4e61423d11db8b1200b3676/art/malie_and_talie_poster_by_shadowmutt17_dconyar-414w-2x.jpg",
     "adult": false,
     "ai": false
@@ -109,7 +109,7 @@
     "type": "PNG Image",
     "image": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/65a465a64a1ac0bdef50a9163b4b009092a76399/art/IMG_20210925_115236_929.jpg",
     "adult": false,
-    "ai": true
+    "ai": false
   },
   {
     "id": "#VEC-015",
@@ -181,7 +181,7 @@
     "type": "JPEG Image",
     "image": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/0fc0d775d0b7e7d480c2f1fc0b7e5e0e86fd6784/art/file_0000000005c06230b294aa9f001ecfec%20(1).png",
     "adult": false,
-    "ai": false
+    "ai": true
   },
   {
     "id": "#VEC-024",
@@ -189,15 +189,15 @@
     "type": "JPEG Image",
     "image": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/0fc0d775d0b7e7d480c2f1fc0b7e5e0e86fd6784/art/untitled%20(2).jpg",
     "adult": false,
-    "ai": true
+    "ai": false
   },
   {
     "id": "#VEC-025",
-    "title": "Projection Room",
+    "title": "DBZ Krima",
     "type": "JPEG Image",
-    "image": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/0fc0d775d0b7e7d480c2f1fc0b7e5e0e86fd6784/art/room_by_shadowmutt17_dcdynq1-fullview.jpg",
+    "image": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/f821a155139939c1a7a5cd1ce327dae177e68968/art/file_00000000b95061f9a674d959ec21a8ad%20(1).pngg",
     "adult": false,
-    "ai": false
+    "ai": true
   },
   {
     "id": "#VEC-026",
@@ -212,7 +212,7 @@
     "title": "Papa",
     "type": "JPEG Image",
     "image": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/0fc0d775d0b7e7d480c2f1fc0b7e5e0e86fd6784/art/NSFW/download%20(29).jpeg",
-    "adult": false,
+    "adult": true,
     "ai": true
   }
 ]
