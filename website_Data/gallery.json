@@ -20,7 +20,7 @@
     "title": "Twin Hide Touch",
     "type": "PNG Image",
     "image": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5c09b00f-24be-4c39-8fa9-a8557fc56928/dd5vell-69ecd485-bb4b-407d-8d56-7ae97601bb3d.png/v1/fill/w_1192,h_670,q_70,strp/my_love_by_shadowmutt17_dd5vell-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii9mLzVjMDliMDBmLTI0YmUtNGMzOS04ZmE5LWE4NTU3ZmM1NjkyOC9kZDV2ZWxsLTY5ZWNkNDg1LWJiNGItNDA3ZC04ZDU2LTdhZTk3NjAxYmIzZC5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.-BUruXoB7m3wHCLlV8rPVoJAEHEykR8w-GTKTtVlekw",
-    "adult": true,
+    "adult": false,
     "ai": false
   },
   {
@@ -156,6 +156,62 @@
     "title": "2026 Apex Cerberus",
     "type": "JPEG Image",
     "image": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/7352887be1279d3f2abad80c82cb5c2aafff41a2/art/download%20(1).jpeg",
+    "adult": false,
+    "ai": true
+  },
+  {
+    "id": "#VEC-021",
+    "title": "Identical Twins",
+    "type": "JPEG Image",
+    "image": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/0fc0d775d0b7e7d480c2f1fc0b7e5e0e86fd6784/art/download%20(3).jpeg",
+    "adult": false,
+    "ai": true
+  },
+  {
+    "id": "#VEC-022",
+    "title": "2026 Apex Cerberus 2",
+    "type": "JPEG Image",
+    "image": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/0fc0d775d0b7e7d480c2f1fc0b7e5e0e86fd6784/art/download.jpeg",
+    "adult": false,
+    "ai": true
+  },
+  {
+    "id": "#VEC-023",
+    "title": "Punker",
+    "type": "JPEG Image",
+    "image": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/0fc0d775d0b7e7d480c2f1fc0b7e5e0e86fd6784/art/file_0000000005c06230b294aa9f001ecfec%20(1).png",
+    "adult": false,
+    "ai": false
+  },
+  {
+    "id": "#VEC-024",
+    "title": "Puff Puff",
+    "type": "JPEG Image",
+    "image": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/0fc0d775d0b7e7d480c2f1fc0b7e5e0e86fd6784/art/untitled%20(2).jpg",
+    "adult": false,
+    "ai": true
+  },
+  {
+    "id": "#VEC-025",
+    "title": "Projection Room",
+    "type": "JPEG Image",
+    "image": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/0fc0d775d0b7e7d480c2f1fc0b7e5e0e86fd6784/art/room_by_shadowmutt17_dcdynq1-fullview.jpg",
+    "adult": false,
+    "ai": false
+  },
+  {
+    "id": "#VEC-026",
+    "title": "Papa",
+    "type": "JPEG Image",
+    "image": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/0fc0d775d0b7e7d480c2f1fc0b7e5e0e86fd6784/art/file_000000009d38622f97c4cef079ba697f_023153.png",
+    "adult": false,
+    "ai": true
+  },
+  {
+    "id": "#VEC-027",
+    "title": "Papa",
+    "type": "JPEG Image",
+    "image": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/0fc0d775d0b7e7d480c2f1fc0b7e5e0e86fd6784/art/NSFW/download%20(29).jpeg",
     "adult": false,
     "ai": true
   }
