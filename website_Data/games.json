@@ -60,18 +60,18 @@
         "hidden": false
     },
     {
-        "title": "Pixel Art Workspace",
-        "engineBadge": "UTILITY_NODE",
-        "engineIcon": "fa-solid fa-compass-drafting",
+        "title": "Jigsaw Studio",
+        "engineBadge": "HTML5 / Canvas",
+        "engineIcon": "fa-solid fa-puzzle-piece",
         "statusText": "COMPLETE",
         "statusClass": "status-complete",
-        "bgIcon": "fa-solid fa-palette",
-        "description": "A lightweight, canvas-based creation interface compiled to establish rapid retro asset generation workflows directly within runtime applications. Complete with custom canvas layouts and optimized save-state handling.",
-        "type": "Creative Software Tool",
-        "architecture": "Modular Dark Environment",
+        "bgIcon": "fa-solid fa-puzzle-piece",
+        "description": "Interactive custom puzzle workshop that slices any local or linked image(s) into playable jigsaw boards with custom cut styles, multi-board workspaces, piece drawer, hints, and auto-solve.",
+        "type": "Puzzle Application",
+        "architecture": "Stand-Alone",
         "statusDetail": "Operational Layer Integrated",
         "buttonText": "INITIALIZE_INTERFACE",
-        "buttonUrl": "404.html",
+        "buttonUrl": "https://vyzlyte.itch.io/jigsaw-studio",
         "hidden": false
     }
 ]
