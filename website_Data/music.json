@@ -163,7 +163,7 @@
           "Contemporary"
         ],
         "coverArt": "",
-        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/f02087966f775f176efdfae1a44a9e47add2069a/music/Christian/Drop%20(1).mp3",
+        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/a2f51d8a59f121f87a325a7a4833c65eec1e40ac/music/Drop%20(1).mp3",
         "format": "audio/mpeg",
         "desc": "Transmitted audio archive node for Drop.",
         "meta": "CODEC: MP3 Core | BITRATE: 320kbps | REGION: Christian Music",
@@ -179,7 +179,7 @@
           "Contemporary"
         ],
         "coverArt": "",
-        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/f02087966f775f176efdfae1a44a9e47add2069a/music/Christian/A%20hollow%20Christmas%20%20(1).mp3",
+        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/a2f51d8a59f121f87a325a7a4833c65eec1e40ac/music/A%20hollow%20Christmas%20%20(1).mp3",
         "format": "audio/mpeg",
         "desc": "Transmitted audio archive node for Hollowed Christmas.",
         "meta": "CODEC: MP3 Core | BITRATE: 320kbps | REGION: Christian Music",
@@ -195,7 +195,7 @@
           "Contemporary"
         ],
         "coverArt": "",
-        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/f02087966f775f176efdfae1a44a9e47add2069a/music/Christian/Black%20tendril.mp3",
+        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/a2f51d8a59f121f87a325a7a4833c65eec1e40ac/music/Black%20tendril.mp3",
         "format": "audio/mpeg",
         "desc": "Transmitted audio archive node for Black Tendril.",
         "meta": "CODEC: MP3 Core | BITRATE: 320kbps | REGION: Christian Music",
@@ -211,7 +211,7 @@
           "Contemporary"
         ],
         "coverArt": "",
-        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/f02087966f775f176efdfae1a44a9e47add2069a/music/Christian/Blacklight%20.mp3",
+        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/a2f51d8a59f121f87a325a7a4833c65eec1e40ac/music/Blacklight%20.mp3",
         "format": "audio/mpeg",
         "desc": "Transmitted audio archive node for Black Light.",
         "meta": "CODEC: MP3 Core | BITRATE: 320kbps | REGION: Christian Music",
@@ -234,7 +234,7 @@
           "Ballad"
         ],
         "coverArt": "",
-        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/f02087966f775f176efdfae1a44a9e47add2069a/music/Binding_Lies.mp3",
+        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/a2f51d8a59f121f87a325a7a4833c65eec1e40ac/music/Binding_Lies.mp3",
         "format": "audio/mpeg",
         "desc": "Entangled in promises that fell apart.",
         "meta": "CODEC: MP3 Core | BITRATE: 320kbps | REGION: Heart Wrench Archive",
@@ -243,51 +243,19 @@
       },
       {
         "trackId": "HWM_track_2",
-        "title": "Hollowed Christmas",
+        "title": "TYVFYM",
         "artist": "Vyz_Lyte",
         "genre": [
           "Emotional",
           "Ballad"
         ],
         "coverArt": "",
-        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/f02087966f775f176efdfae1a44a9e47add2069a/music/HeartWrench/A%20hollow%20Christmas%20%20(1).mp3",
+        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/a2f51d8a59f121f87a325a7a4833c65eec1e40ac/music/Thank%20You%20Very%20Fuck%20You%20Much.mp3",
         "format": "audio/mpeg",
-        "desc": "Transmitted audio archive node for Hollowed Christmas.",
+        "desc": "Transmitted audio archive node for Thank You Very Fuck You Much.",
         "meta": "CODEC: MP3 Core | BITRATE: 320kbps | REGION: Heart Wrench Music",
         "lyricsFile": "",
-        "lyrics": "Transmitted lyrics for Hollowed Christmas..."
-      },
-      {
-        "trackId": "HWM_track_3",
-        "title": "Black Tendril",
-        "artist": "Vyz_Lyte",
-        "genre": [
-          "Emotional",
-          "Ballad"
-        ],
-        "coverArt": "",
-        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/f02087966f775f176efdfae1a44a9e47add2069a/music/HeartWrench/Black%20tendril.mp3",
-        "format": "audio/mpeg",
-        "desc": "Transmitted audio archive node for Black Tendril.",
-        "meta": "CODEC: MP3 Core | BITRATE: 320kbps | REGION: Heart Wrench Music",
-        "lyricsFile": "",
-        "lyrics": "Transmitted lyrics for Black Tendril..."
-      },
-      {
-        "trackId": "HWM_track_4",
-        "title": "Black Light",
-        "artist": "Vyz_Lyte",
-        "genre": [
-          "Emotional",
-          "Ballad"
-        ],
-        "coverArt": "",
-        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/f02087966f775f176efdfae1a44a9e47add2069a/music/HeartWrench/Blacklight%20.mp3",
-        "format": "audio/mpeg",
-        "desc": "Transmitted audio archive node for Black Light.",
-        "meta": "CODEC: MP3 Core | BITRATE: 320kbps | REGION: Heart Wrench Music",
-        "lyricsFile": "",
-        "lyrics": "Transmitted lyrics for Black Light..."
+        "lyrics": "Transmitted lyrics..."
       },
       {
         "trackId": "HWM_track_5",
@@ -298,7 +266,7 @@
           "Ballad"
         ],
         "coverArt": "",
-        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/f02087966f775f176efdfae1a44a9e47add2069a/music/HeartWrench/Eternal%20rest.mp3",
+        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/a2f51d8a59f121f87a325a7a4833c65eec1e40ac/music/Eternal%20rest.mp3",
         "format": "audio/mpeg",
         "desc": "Transmitted audio archive node for Eternal Rest.",
         "meta": "CODEC: MP3 Core | BITRATE: 320kbps | REGION: Heart Wrench Music",
@@ -321,7 +289,7 @@
           "Explicit"
         ],
         "coverArt": "",
-        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/f02087966f775f176efdfae1a44a9e47add2069a/music/Smut/Daddy%20knows.mp3",
+        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/a2f51d8a59f121f87a325a7a4833c65eec1e40ac/music/Daddy%20knows.mp3",
         "format": "audio/mpeg",
         "desc": "Transmitted audio archive node for Daddy's Girl.",
         "meta": "CODEC: MP3 Core | BITRATE: 320kbps | REGION: Smut Music",
