@@ -172,52 +172,21 @@
       },
       {
         "trackId": "CM_track_2",
-        "title": "Hollowed Christmas",
+        "title": "Kneel",
         "artist": "Vyz_Lyte",
         "genre": [
           "Spiritual",
           "Contemporary"
         ],
         "coverArt": "",
-        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/a2f51d8a59f121f87a325a7a4833c65eec1e40ac/music/A%20hollow%20Christmas%20%20(1).mp3",
+        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/59b45f8a164294e629feadf062f504c733f01658/music/Kneel%20When%20God%20Speaks.mp3",
         "format": "audio/mpeg",
-        "desc": "Transmitted audio archive node for Hollowed Christmas.",
+        "desc": "Transmitted audio archive node for Kneel.",
         "meta": "CODEC: MP3 Core | BITRATE: 320kbps | REGION: Christian Music",
         "lyricsFile": "",
-        "lyrics": "Transmitted lyrics for Hollowed Christmas..."
-      },
-      {
-        "trackId": "CM_track_3",
-        "title": "Black Tendril",
-        "artist": "Vyz_Lyte",
-        "genre": [
-          "Spiritual",
-          "Contemporary"
-        ],
-        "coverArt": "",
-        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/a2f51d8a59f121f87a325a7a4833c65eec1e40ac/music/Black%20tendril.mp3",
-        "format": "audio/mpeg",
-        "desc": "Transmitted audio archive node for Black Tendril.",
-        "meta": "CODEC: MP3 Core | BITRATE: 320kbps | REGION: Christian Music",
-        "lyricsFile": "",
-        "lyrics": "Transmitted lyrics for Black Tendril..."
-      },
-      {
-        "trackId": "CM_track_4",
-        "title": "Black Light",
-        "artist": "Vyz_Lyte",
-        "genre": [
-          "Spiritual",
-          "Contemporary"
-        ],
-        "coverArt": "",
-        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/a2f51d8a59f121f87a325a7a4833c65eec1e40ac/music/Blacklight%20.mp3",
-        "format": "audio/mpeg",
-        "desc": "Transmitted audio archive node for Black Light.",
-        "meta": "CODEC: MP3 Core | BITRATE: 320kbps | REGION: Christian Music",
-        "lyricsFile": "",
-        "lyrics": "Transmitted lyrics for Black Light..."
+        "lyrics": "Transmitted lyrics for Kneel..."
       }
+
     ]
   },
   {
@@ -272,9 +241,80 @@
         "meta": "CODEC: MP3 Core | BITRATE: 320kbps | REGION: Heart Wrench Music",
         "lyricsFile": "",
         "lyrics": "Transmitted lyrics for Eternal Rest..."
+      },
+      {
+        "trackId": "CM_track_2",
+        "title": "Hollowed Christmas",
+        "artist": "Vyz_Lyte",
+        "genre": [
+          "Spiritual",
+          "Contemporary"
+        ],
+        "coverArt": "",
+        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/a2f51d8a59f121f87a325a7a4833c65eec1e40ac/music/A%20hollow%20Christmas%20%20(1).mp3",
+        "format": "audio/mpeg",
+        "desc": "Transmitted audio archive node for Hollowed Christmas.",
+        "meta": "CODEC: MP3 Core | BITRATE: 320kbps | REGION: Christian Music",
+        "lyricsFile": "",
+        "lyrics": "Transmitted lyrics for Hollowed Christmas..."
+      },
+      {
+        "trackId": "CM_track_3",
+        "title": "Black Tendril",
+        "artist": "Vyz_Lyte",
+        "genre": [
+          "Spiritual",
+          "Contemporary"
+        ],
+        "coverArt": "",
+        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/a2f51d8a59f121f87a325a7a4833c65eec1e40ac/music/Black%20tendril.mp3",
+        "format": "audio/mpeg",
+        "desc": "Transmitted audio archive node for Black Tendril.",
+        "meta": "CODEC: MP3 Core | BITRATE: 320kbps | REGION: Christian Music",
+        "lyricsFile": "",
+        "lyrics": "Transmitted lyrics for Black Tendril..."
+      },
+      {
+        "trackId": "CM_track_4",
+        "title": "Black Light",
+        "artist": "Vyz_Lyte",
+        "genre": [
+          "Spiritual",
+          "Contemporary"
+        ],
+        "coverArt": "",
+        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/a2f51d8a59f121f87a325a7a4833c65eec1e40ac/music/Blacklight%20.mp3",
+        "format": "audio/mpeg",
+        "desc": "Transmitted audio archive node for Black Light.",
+        "meta": "CODEC: MP3 Core | BITRATE: 320kbps | REGION: Christian Music",
+        "lyricsFile": "",
+        "lyrics": "Transmitted lyrics for Black Light..."
       }
     ]
   },
+  {
+    "albumTitle": "// Political Music",
+    "sectionId": "album-political",
+    "marginTop": "40px",
+    "tracks": [
+      {
+        "trackId": "Pol_track_1",
+        "title": "Freedom",
+        "artist": "Vyz_Lyte",
+        "genre": [
+          "Dark Electronic",
+          "Explicit"
+        ],
+        "coverArt": "",
+        "audioUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/59b45f8a164294e629feadf062f504c733f01658/music/Freedom.mp3",
+        "format": "audio/mpeg",
+        "desc": "Transmitted audio archive node for Freedom.",
+        "meta": "CODEC: MP3 Core | BITRATE: 320kbps | REGION: Freedom Music",
+        "lyricsFile": "",
+        "lyrics": "Transmitted lyrics for Daddy's Girl..."
+      }
+    ]
+  }
   {
     "albumTitle": "// Smut Music",
     "sectionId": "album-smut",
