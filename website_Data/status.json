@@ -1,5 +1,5 @@
 {
-    "online": true,
+    "online": false,
     "hide": false,
     "onlineLabel": "[ STATE: ONLINE ]",
     "offlineLabel": "[ STATE: OFFLINE ]"
