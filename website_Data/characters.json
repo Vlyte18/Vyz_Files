@@ -143,6 +143,7 @@
   {
     "identity": "Anvil",
     "gender": "Male",
+    "classification": "",
     "birth": "12/06",
     "age": "Immortal",
     "height": "5'11\"",
@@ -419,6 +420,147 @@
         "Apples Cake manages the vast agricultural sectors with unwavering optimism and relentless physical labor.",
         "Renowned for both her harvest yield and her hospitality."
       ]
+    },
+    "sub_category": "furries"
+  },
+  {
+    "identity": "Aurora 255",
+    "gender": "Female",
+    "classification": "Anthro Hybrid Beast",
+    "birth": "12/21",
+    "age": "46 YRS",
+    "height": "70'5",
+    "weight": "628,317.45 pounds",
+    "image": "",
+    "fullBodyImage": "",
+    "themeMusic": "",
+    "statusTag": "SECURE_RECORD // LIVE",
+    "statusClass": "status-active",
+    "hiddenBtn": false,
+    "aliases": "Mriya",
+    "classificationBadge": "HEAVY BEAST UNIT",
+    "occupation": "Supplier / Cargo Jet",
+    "personality": "Alluring, Direct, Reliable",
+    "morphological": {
+      "skinTone": "Satin",
+      "skinTexture": "Satin smooth",
+      "facialShape": "Nose Cone",
+      "eyeProfile": "Sharp",
+      "features": "Wide wing span, 6 Huge engines",
+      "hairAnalysis": "Bold",
+      "bodyType": "Curvy",
+      "posture": "Relaxed",
+      "dress": "Thin / Small Bikini",
+      "tacticalGear": "N/A",
+      "accessories": "ID badge"
+    },
+    "registration": {
+      "firstName": "Aurora",
+      "middleName": "",
+      "lastName": "255",
+      "nickname": "Mriya"
+    },
+    "chronological": {
+      "existenceStatus": "Active / Operative",
+      "dob": "12/21",
+      "pob": "Ukraine",
+      "tob": "1350",
+      "ageOfDeath": "N/A",
+      "dateOfDeath": "N/A",
+      "pod": "N/A",
+      "tod": "N/A"
+    },
+    "cognitive": {
+      "motivation": "Building worlds and interactive systems",
+      "moralCore": "Neutral Good",
+      "selfControl": "Absolute",
+      "discouragement": "Bad contracts",
+      "iqRatio": "160",
+      "psycheClass": "Brute",
+      "confidenceMatrix": "Absolute",
+      "philosophy": "As above, so below",
+      "corePhobia": "Missiles",
+      "educationIndex": "Air Academy"
+    },
+    "physiological": {
+      "bloodType": "Unknown",
+      "dominantHand": "Left",
+      "visionRatio": "Standard",
+      "vulnerabilityVector": "Over Weight",
+      "reinforcements": "Flight capability",
+      "deviations": "Heat Seeking Missiles"
+    },
+    "interpersonal": {
+      "sexuality": "Asexual",
+      "orientationVector": "Selective",
+      "statusMatrix": "Single",
+      "timelineRange": "Soviet Union",
+      "firstAttachment": "N/A",
+      "primaryPartner": "Classified",
+      "virginSpecs": "No Data"
+    },
+    "faction": {
+      "name": "Nato",
+      "position": "Cargo Carrier",
+      "duration": "Decades",
+      "motivation": "Delivery",
+      "faithIndex": "Neutral",
+      "deityVector": "Self",
+      "ultimateGoal": "Save Nations",
+      "hostileEntities": "Air pirates",
+      "totalMembers": "1000",
+      "leaderNode": "Classified"
+    },
+    "operational": {
+      "contractRole": "Cargo Transport",
+      "realmRange": "All Sectors",
+      "dialects": "Standard",
+      "compensation": "Bounty Payout",
+      "domicileZone": "Alley Safehouse",
+      "maintenanceCost": "High",
+      "residents": "Self, and military personel",
+      "geometry": "Hanger Base"
+    },
+    "celestial": {
+      "zodiacVector": "Sagittarius",
+      "resonanceStone": "Tanzanite",
+      "designatedRole": "Cargo Transport",
+      "alignmentIndex": "Neutral"
+    },
+    "tacticalPerformance": {
+      "traitsPositive": [
+        "Flight",
+        "High Durability"
+      ],
+      "traitsNegative": [
+        "Slow",
+        "Heavy"
+      ],
+      "skillsPositive": [
+        "Heavy Transportation",
+        "Customer Service",
+        "Aerial Navigation"
+      ],
+      "skillsNegative": [
+        "Agility",
+        "Frontline Combat"
+      ],
+      "magicalPositive": [
+        "None"
+      ],
+      "magicalNegative": [
+        "All Magic"
+      ],
+      "cognitiveEchoes": [
+        "Memory Fragmentation"
+      ]
+    },
+    "narrative": {
+      "definingMoment": "Transporting a generator to power a village",
+      "childhoodLogs": "N/A",
+      "criticalHistory": "",
+      "worstMoments": "",
+      "deepBiography": []
     },
     "sub_category": "furries"
   },
@@ -990,147 +1132,6 @@
     "sub_category": "other"
   },
   {
-    "identity": "Forge",
-    "gender": "Male",
-    "classification": "Gorgon / Cyborg Hybrid",
-    "birth": "07/30",
-    "age": "45 YRS",
-    "height": "6'4\"",
-    "weight": "350 pounds",
-    "image": "",
-    "fullBodyImage": "",
-    "themeMusic": "",
-    "statusTag": "SECURE_RECORD // LIVE",
-    "statusClass": "status-active",
-    "hiddenBtn": false,
-    "aliases": "The Cyber Smith",
-    "classificationBadge": "CYBERNETIC MASTER",
-    "occupation": "Chief Weapons Engineer",
-    "personality": "Calculated, Meticulous, Driven",
-    "morphological": {
-      "skinTone": "Metallic Grey",
-      "skinTexture": "Plated steel",
-      "facialShape": "Heavy",
-      "eyeProfile": "Red optical sensors",
-      "features": "Hydraulic arms, pneumatic joints",
-      "hairAnalysis": "None",
-      "bodyType": "Reinforced heavy frame",
-      "posture": "Grounded",
-      "dress": "Engineer exo-suit",
-      "tacticalGear": "Plasma welder, kinetic hammer",
-      "accessories": "Tool rig"
-    },
-    "registration": {
-      "firstName": "Forge",
-      "middleName": "T.",
-      "lastName": "Machina",
-      "nickname": "Mechanist"
-    },
-    "chronological": {
-      "existenceStatus": "Active",
-      "dob": "07/30",
-      "pob": "Sector 9 Foundry",
-      "tob": "0900 Hours",
-      "ageOfDeath": "",
-      "dateOfDeath": "",
-      "pod": "",
-      "tod": ""
-    },
-    "cognitive": {
-      "motivation": "Engineering perfection",
-      "moralCore": "Lawful Neutral",
-      "selfControl": "Absolute",
-      "discouragement": "System failure",
-      "iqRatio": "135",
-      "psycheClass": "Master Architect",
-      "confidenceMatrix": "Stable",
-      "philosophy": "Flesh is weak, metal endures",
-      "corePhobia": "Magnetic disruption",
-      "educationIndex": "Advanced Cybernetics"
-    },
-    "physiological": {
-      "bloodType": "Synthetic Fluid",
-      "dominantHand": "Ambidextrous",
-      "visionRatio": "Infrared & X-Ray",
-      "vulnerabilityVector": "High-voltage EMP",
-      "reinforcements": "Titanium alloy skeleton",
-      "deviations": "Fully mechanized limbs"
-    },
-    "interpersonal": {
-      "sexuality": "Asexual",
-      "orientationVector": "Isolated",
-      "statusMatrix": "Single",
-      "timelineRange": "Industrial Era",
-      "firstAttachment": "The Core",
-      "primaryPartner": "None",
-      "virginSpecs": "No Data"
-    },
-    "faction": {
-      "name": "Machine Cult",
-      "position": "Chief Engineer",
-      "duration": "20 Cycles",
-      "motivation": "Mechanization",
-      "faithIndex": "Dogmatic",
-      "deityVector": "The Machine",
-      "ultimateGoal": "Full digital ascension",
-      "hostileEntities": "Organic purists",
-      "totalMembers": "400",
-      "leaderNode": "Self"
-    },
-    "operational": {
-      "contractRole": "Master Builder",
-      "realmRange": "Foundry Sector",
-      "dialects": "Binary Code",
-      "compensation": "Rare Metals",
-      "domicileZone": "Workshop Prime",
-      "maintenanceCost": "Very High",
-      "residents": "Self and Drones",
-      "geometry": "Industrial Assembly Hall"
-    },
-    "celestial": {
-      "zodiacVector": "Capricorn",
-      "resonanceStone": "Tungsten",
-      "designatedRole": "Engineer",
-      "alignmentIndex": "Lawful Neutral"
-    },
-    "tacticalPerformance": {
-      "traitsPositive": [
-        "Exceptional Strength",
-        "Immunity to Poison"
-      ],
-      "traitsNegative": [
-        "Slow Speed"
-      ],
-      "skillsPositive": [
-        "Mecha Engineering",
-        "Heavy Repair"
-      ],
-      "skillsNegative": [
-        "Stealth"
-      ],
-      "magicalPositive": [
-        "Energy Shielding"
-      ],
-      "magicalNegative": [
-        "Organic Healing"
-      ],
-      "cognitiveEchoes": [
-        "Machine Logic Loop"
-      ]
-    },
-    "narrative": {
-      "definingMoment": "Constructing the orbital defense railgun.",
-      "childhoodLogs": "Began augmenting his own body at age 12.",
-      "criticalHistory": "Survived the great core meltdown.",
-      "worstMoments": "Loss of prototype unit 01.",
-      "deepBiography": [
-        "Forge has replaced nearly all organic parts with high-grade cybernetic enhancements in his pursuit of engineering perfection.",
-        "Runs the largest foundry in the sector."
-      ]
-    },
-    "sub_category": "other"
-  },
-  {
     "identity": "Feh",
     "gender": "Female",
     "classification": "Elf / Sprite",
@@ -1270,6 +1271,147 @@
       ]
     },
     "sub_category": "elves"
+  },
+  {
+    "identity": "Forge",
+    "gender": "Male",
+    "classification": "Gorgon / Cyborg Hybrid",
+    "birth": "07/30",
+    "age": "45 YRS",
+    "height": "6'4\"",
+    "weight": "350 pounds",
+    "image": "",
+    "fullBodyImage": "",
+    "themeMusic": "",
+    "statusTag": "SECURE_RECORD // LIVE",
+    "statusClass": "status-active",
+    "hiddenBtn": false,
+    "aliases": "The Cyber Smith",
+    "classificationBadge": "CYBERNETIC MASTER",
+    "occupation": "Chief Weapons Engineer",
+    "personality": "Calculated, Meticulous, Driven",
+    "morphological": {
+      "skinTone": "Metallic Grey",
+      "skinTexture": "Plated steel",
+      "facialShape": "Heavy",
+      "eyeProfile": "Red optical sensors",
+      "features": "Hydraulic arms, pneumatic joints",
+      "hairAnalysis": "None",
+      "bodyType": "Reinforced heavy frame",
+      "posture": "Grounded",
+      "dress": "Engineer exo-suit",
+      "tacticalGear": "Plasma welder, kinetic hammer",
+      "accessories": "Tool rig"
+    },
+    "registration": {
+      "firstName": "Forge",
+      "middleName": "T.",
+      "lastName": "Machina",
+      "nickname": "Mechanist"
+    },
+    "chronological": {
+      "existenceStatus": "Active",
+      "dob": "07/30",
+      "pob": "Sector 9 Foundry",
+      "tob": "0900 Hours",
+      "ageOfDeath": "",
+      "dateOfDeath": "",
+      "pod": "",
+      "tod": ""
+    },
+    "cognitive": {
+      "motivation": "Engineering perfection",
+      "moralCore": "Lawful Neutral",
+      "selfControl": "Absolute",
+      "discouragement": "System failure",
+      "iqRatio": "135",
+      "psycheClass": "Master Architect",
+      "confidenceMatrix": "Stable",
+      "philosophy": "Flesh is weak, metal endures",
+      "corePhobia": "Magnetic disruption",
+      "educationIndex": "Advanced Cybernetics"
+    },
+    "physiological": {
+      "bloodType": "Synthetic Fluid",
+      "dominantHand": "Ambidextrous",
+      "visionRatio": "Infrared & X-Ray",
+      "vulnerabilityVector": "High-voltage EMP",
+      "reinforcements": "Titanium alloy skeleton",
+      "deviations": "Fully mechanized limbs"
+    },
+    "interpersonal": {
+      "sexuality": "Asexual",
+      "orientationVector": "Isolated",
+      "statusMatrix": "Single",
+      "timelineRange": "Industrial Era",
+      "firstAttachment": "The Core",
+      "primaryPartner": "None",
+      "virginSpecs": "No Data"
+    },
+    "faction": {
+      "name": "Machine Cult",
+      "position": "Chief Engineer",
+      "duration": "20 Cycles",
+      "motivation": "Mechanization",
+      "faithIndex": "Dogmatic",
+      "deityVector": "The Machine",
+      "ultimateGoal": "Full digital ascension",
+      "hostileEntities": "Organic purists",
+      "totalMembers": "400",
+      "leaderNode": "Self"
+    },
+    "operational": {
+      "contractRole": "Master Builder",
+      "realmRange": "Foundry Sector",
+      "dialects": "Binary Code",
+      "compensation": "Rare Metals",
+      "domicileZone": "Workshop Prime",
+      "maintenanceCost": "Very High",
+      "residents": "Self and Drones",
+      "geometry": "Industrial Assembly Hall"
+    },
+    "celestial": {
+      "zodiacVector": "Capricorn",
+      "resonanceStone": "Tungsten",
+      "designatedRole": "Engineer",
+      "alignmentIndex": "Lawful Neutral"
+    },
+    "tacticalPerformance": {
+      "traitsPositive": [
+        "Exceptional Strength",
+        "Immunity to Poison"
+      ],
+      "traitsNegative": [
+        "Slow Speed"
+      ],
+      "skillsPositive": [
+        "Mecha Engineering",
+        "Heavy Repair"
+      ],
+      "skillsNegative": [
+        "Stealth"
+      ],
+      "magicalPositive": [
+        "Energy Shielding"
+      ],
+      "magicalNegative": [
+        "Organic Healing"
+      ],
+      "cognitiveEchoes": [
+        "Machine Logic Loop"
+      ]
+    },
+    "narrative": {
+      "definingMoment": "Constructing the orbital defense railgun.",
+      "childhoodLogs": "Began augmenting his own body at age 12.",
+      "criticalHistory": "Survived the great core meltdown.",
+      "worstMoments": "Loss of prototype unit 01.",
+      "deepBiography": [
+        "Forge has replaced nearly all organic parts with high-grade cybernetic enhancements in his pursuit of engineering perfection.",
+        "Runs the largest foundry in the sector."
+      ]
+    },
+    "sub_category": "other"
   },
   {
     "identity": "Galastra",

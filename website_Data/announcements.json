@@ -2,23 +2,23 @@
   "announcements": [
     {
       "id": "update-01",
-      "title": "Major Bug Fix",
-      "icon": "fa-solid fa-triangle-exclamation",
-      "content": "Fixed a bug that would prevent pages from loading",
-      "datePublished": "2026.11.20",
-      "startDate": "2026-11-20",
-      "endDate": "2026-11-22",
-      "link": "#"
+      "title": "Music Update",
+      "icon": "fa-solid fa-up-right-from-square",
+      "content": "Added new music! check out our youtube channel for the latest drop!",
+      "datePublished": "2026.12.04",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-26",
+      "link": "https://youtu.be/6skZ7p_-lGQ?si=lt472YRGTD8Pe2fX"
     },
     {
       "id": "update-02",
-      "title": "Added more content!",
-      "icon": "fa-solid fa-circle-check",
-      "content": "Added more pages to the website and corrected disabled links, and page data to ensure accuracy. Added more music and fixed lyric errors",
-      "datePublished": "2026-06-20",
-      "startDate": "2026-06-20",
-      "endDate": "2026-11-22",
-      "link": "#"
+      "title": "Added a new game!",
+      "icon": "fa-solid fa-puzzle-piece",
+      "content": "We published out first windows Game!. find out more about it here!",
+      "datePublished": "2026-12-02",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-10",
+      "link": "https://vyzlyte.itch.io/jigsaw-studio"
     }
   ]
 }

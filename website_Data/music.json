@@ -186,7 +186,6 @@
         "lyricsFile": "",
         "lyrics": "Transmitted lyrics for Kneel..."
       }
-
     ]
   },
   {
@@ -227,7 +226,7 @@
         "lyrics": "Transmitted lyrics..."
       },
       {
-        "trackId": "HWM_track_5",
+        "trackId": "HWM_track_3",
         "title": "Eternal Rest",
         "artist": "Vyz_Lyte",
         "genre": [
@@ -243,7 +242,7 @@
         "lyrics": "Transmitted lyrics for Eternal Rest..."
       },
       {
-        "trackId": "CM_track_2",
+        "trackId": "HWM_track_4",
         "title": "Hollowed Christmas",
         "artist": "Vyz_Lyte",
         "genre": [
@@ -259,7 +258,7 @@
         "lyrics": "Transmitted lyrics for Hollowed Christmas..."
       },
       {
-        "trackId": "CM_track_3",
+        "trackId": "HWM_track_5",
         "title": "Black Tendril",
         "artist": "Vyz_Lyte",
         "genre": [
@@ -275,7 +274,7 @@
         "lyrics": "Transmitted lyrics for Black Tendril..."
       },
       {
-        "trackId": "CM_track_4",
+        "trackId": "HWM_track_6",
         "title": "Black Light",
         "artist": "Vyz_Lyte",
         "genre": [
@@ -311,10 +310,10 @@
         "desc": "Transmitted audio archive node for Freedom.",
         "meta": "CODEC: MP3 Core | BITRATE: 320kbps | REGION: Freedom Music",
         "lyricsFile": "",
-        "lyrics": "Transmitted lyrics for Daddy's Girl..."
+        "lyrics": "Transmitted lyrics for Freedom..."
       }
     ]
-  }
+  },
   {
     "albumTitle": "// Smut Music",
     "sectionId": "album-smut",
