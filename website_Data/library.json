@@ -17,6 +17,13 @@
           "img": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/3a570ca124d76fb227dea483bcf5b92383868a41/art/book_cover/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Prayer of Absolute Fruit Book Cover",
           "synopsis": "A Prayer written by a youth of his discovery of the One and Only true God Christ. With poetic Old English Language and scripture to back up his prayers.",
+          "freeRead": {
+            "enabled": true,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Kindle (Coming Soon)", "url": "#", "external": false },
             { "text": "Google Play", "url": "https://play.google.com/store/books/details?id=aK7FEQAAQBAJ", "external": true }
@@ -41,6 +48,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -59,6 +73,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -77,6 +98,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -95,6 +123,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -113,6 +148,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -131,6 +173,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -149,6 +198,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -167,6 +223,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -185,6 +248,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -203,6 +273,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -221,6 +298,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -239,6 +323,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -257,6 +348,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -275,6 +373,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -293,6 +398,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -311,6 +423,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -329,6 +448,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -347,6 +473,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -365,6 +498,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -383,6 +523,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -406,6 +553,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -424,6 +578,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -442,6 +603,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -460,6 +628,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -478,6 +653,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -496,6 +678,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -514,6 +703,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -532,6 +728,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -550,6 +753,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -568,6 +778,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -586,6 +803,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -604,6 +828,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -622,6 +853,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -640,6 +878,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -658,6 +903,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -676,6 +928,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -694,6 +953,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -712,6 +978,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -730,6 +1003,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Root of a Giant Dream Cover",
           "synopsis": "An exploratory narrative delving into massive scale architectural dreams and digital consciousness landscapes.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
           ]
@@ -753,6 +1033,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "One Day Cover",
           "synopsis": "The foundational narrative of the One Day series, exploring compressed time loops and personal reflection.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Preview (In Dev)", "url": "#", "external": false }
           ]
@@ -771,6 +1058,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Two Day Cover",
           "synopsis": "Continuation of the sequence. Expanding the scope of the narrative horizon.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Coming Soon", "url": "#", "external": false }
           ]
@@ -789,6 +1083,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Future Day Cover",
           "synopsis": "Looking forward into speculative timelines within the series continuity.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Coming Soon", "url": "#", "external": false }
           ]
@@ -807,6 +1108,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Final Day Cover",
           "synopsis": "The impending convergence point of the narrative sequence.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Coming Soon", "url": "#", "external": false }
           ]
@@ -825,6 +1133,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Judgement Day Cover",
           "synopsis": "The concluding chapter and resolution of the overarching series arc.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Coming Soon", "url": "#", "external": false }
           ]
@@ -843,6 +1158,13 @@
           "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
           "alt": "Yesterday Cover",
           "synopsis": "A side story exploring events surrounding the sequence.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
           "links": [
             { "text": "Coming Soon", "url": "#", "external": false }
           ]
@@ -851,3 +1173,6 @@
     }
   ]
 }
+```[cite: 7]
+
+When you're ready for the next file, let me know whether you want `library.css`, `library.html`, or the separate `reader.html`/`reader.css`.
