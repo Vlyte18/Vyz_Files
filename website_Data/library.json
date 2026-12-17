@@ -20,7 +20,7 @@
           "freeRead": {
             "enabled": true,
             "label": "Read...",
-            "epubUrl": "",
+            "epubUrl": "https://raw.githubusercontent.com/Vlyte18/Vyz_Files/main/library_books/Prayer%20of%20Fruit.epub",
             "isDemo": false,
             "demoChars": 750
           },
