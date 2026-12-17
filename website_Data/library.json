@@ -1353,4 +1353,145 @@
             "label": "Read Free",
             "epubUrl": "",
             "isDemo": false,
-            "demoChars":
+            "demoChars": 750
+          },
+          "links": [
+            {
+              "text": "Coming Soon",
+              "url": "#",
+              "external": false
+            }
+          ]
+        },
+        {
+          "id": "futureday",
+          "fileName": "Future Day.ser (soon)",
+          "icon": "fa-regular fa-file-lines file-icon",
+          "status": "offline",
+          "title": "Future Day",
+          "genre": [
+            "Sci-Fi",
+            "Drama"
+          ],
+          "bookType": "Serialized Novel",
+          "length": "Novel",
+          "size": "SIZE: Serialized Novel",
+          "type": "TYPE: Upcoming",
+          "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
+          "alt": "Future Day Cover",
+          "synopsis": "Looking forward into speculative timelines within the series continuity.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
+          "links": [
+            {
+              "text": "Coming Soon",
+              "url": "#",
+              "external": false
+            }
+          ]
+        },
+        {
+          "id": "finalday",
+          "fileName": "Final Day.ser (soon)",
+          "icon": "fa-regular fa-file-lines file-icon",
+          "status": "offline",
+          "title": "Final Day",
+          "genre": [
+            "Drama",
+            "Thriller"
+          ],
+          "bookType": "Serialized Novel",
+          "length": "Novel",
+          "size": "SIZE: Serialized Novel",
+          "type": "TYPE: Upcoming",
+          "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
+          "alt": "Final Day Cover",
+          "synopsis": "The impending convergence point of the narrative sequence.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
+          "links": [
+            {
+              "text": "Coming Soon",
+              "url": "#",
+              "external": false
+            }
+          ]
+        },
+        {
+          "id": "judgementday",
+          "fileName": "Judgement Day.ser (soon)",
+          "icon": "fa-regular fa-file-lines file-icon",
+          "status": "offline",
+          "title": "Judgement Day",
+          "genre": [
+            "Drama",
+            "Speculative"
+          ],
+          "bookType": "Serialized Novel",
+          "length": "Novel",
+          "size": "SIZE: Serialized Novel",
+          "type": "TYPE: Upcoming",
+          "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
+          "alt": "Judgement Day Cover",
+          "synopsis": "The concluding chapter and resolution of the overarching series arc.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
+          "links": [
+            {
+              "text": "Coming Soon",
+              "url": "#",
+              "external": false
+            }
+          ]
+        },
+        {
+          "id": "yesterday_side_story",
+          "fileName": "Yesterday.ser (soon)",
+          "icon": "fa-regular fa-file-lines file-icon",
+          "status": "offline",
+          "title": "Yesterday (Side Story)",
+          "genre": [
+            "Drama",
+            "Side Story"
+          ],
+          "bookType": "Serialized Novel",
+          "length": "Side Story",
+          "size": "SIZE: Serialized Novel",
+          "type": "TYPE: Upcoming",
+          "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
+          "alt": "Yesterday Cover",
+          "synopsis": "A side story exploring events surrounding the sequence.",
+          "freeRead": {
+            "enabled": false,
+            "label": "Read Free",
+            "epubUrl": "",
+            "isDemo": false,
+            "demoChars": 750
+          },
+          "links": [
+            {
+              "text": "Coming Soon",
+              "url": "#",
+              "external": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
