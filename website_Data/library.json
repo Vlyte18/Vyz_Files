@@ -9,7 +9,10 @@
           "icon": "fa-regular fa-file-lines file-icon",
           "status": "online",
           "title": "Prayer Of Absolute Fruit",
-          "genre": ["Spiritual", "Poetry"],
+          "genre": [
+            "Spiritual",
+            "Poetry"
+          ],
           "bookType": "Premium Release",
           "length": "Letter / Poem",
           "size": "SIZE: Letter/Poem",
@@ -25,8 +28,16 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Kindle (Coming Soon)", "url": "#", "external": false },
-            { "text": "Google Play", "url": "https://play.google.com/store/books/details?id=aK7FEQAAQBAJ", "external": true }
+            {
+              "text": "Kindle (Coming Soon)",
+              "url": "#",
+              "external": false
+            },
+            {
+              "text": "Google Play",
+              "url": "https://play.google.com/store/books/details?id=aK7FEQAAQBAJ",
+              "external": true
+            }
           ]
         }
       ]
@@ -40,7 +51,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Sci-Fi", "Surreal"],
+          "genre": [
+            "Sci-Fi",
+            "Surreal"
+          ],
           "bookType": "Interactive Serial",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -56,7 +70,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -65,7 +83,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Dark", "Psychological"],
+          "genre": [
+            "Dark",
+            "Psychological"
+          ],
           "bookType": "Interactive Serial",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -81,7 +102,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -90,7 +115,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Fantasy", "Arcana"],
+          "genre": [
+            "Fantasy",
+            "Arcana"
+          ],
           "bookType": "Interactive Serial",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -106,7 +134,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -115,7 +147,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Fantasy", "Arcana"],
+          "genre": [
+            "Fantasy",
+            "Arcana"
+          ],
           "bookType": "Interactive Serial",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -131,7 +166,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -140,7 +179,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Action", "Sci-Fi"],
+          "genre": [
+            "Action",
+            "Sci-Fi"
+          ],
           "bookType": "Interactive Serial",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -156,7 +198,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -165,7 +211,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Mystery", "Thriller"],
+          "genre": [
+            "Mystery",
+            "Thriller"
+          ],
           "bookType": "Interactive Serial",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -181,7 +230,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -190,7 +243,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Horror", "Dark"],
+          "genre": [
+            "Horror",
+            "Dark"
+          ],
           "bookType": "Interactive Serial",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -206,7 +262,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -215,7 +275,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Action", "Survival"],
+          "genre": [
+            "Action",
+            "Survival"
+          ],
           "bookType": "Interactive Serial",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -231,7 +294,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -240,7 +307,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Dark", "Thriller"],
+          "genre": [
+            "Dark",
+            "Thriller"
+          ],
           "bookType": "Interactive Serial",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -256,7 +326,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -265,7 +339,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Horror", "Mystery"],
+          "genre": [
+            "Horror",
+            "Mystery"
+          ],
           "bookType": "Interactive Serial",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -281,7 +358,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -290,7 +371,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Fantasy", "Adventure"],
+          "genre": [
+            "Fantasy",
+            "Adventure"
+          ],
           "bookType": "Interactive Serial",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -306,7 +390,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -315,7 +403,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Horror", "Gothic"],
+          "genre": [
+            "Horror",
+            "Gothic"
+          ],
           "bookType": "Interactive Serial",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -331,7 +422,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -340,7 +435,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Psychological", "Drama"],
+          "genre": [
+            "Psychological",
+            "Drama"
+          ],
           "bookType": "Interactive Serial",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -356,7 +454,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -365,7 +467,9 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Horror"],
+          "genre": [
+            "Horror"
+          ],
           "bookType": "Interactive Serial",
           "length": "Short Story",
           "size": "SIZE: Interactive Serial",
@@ -381,7 +485,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -390,7 +498,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Psychological", "Sci-Fi"],
+          "genre": [
+            "Psychological",
+            "Sci-Fi"
+          ],
           "bookType": "Interactive Serial",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -406,7 +517,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -415,7 +530,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Sci-Fi", "Thriller"],
+          "genre": [
+            "Sci-Fi",
+            "Thriller"
+          ],
           "bookType": "Interactive Serial",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -431,7 +549,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -440,7 +562,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Sci-Fi", "Action"],
+          "genre": [
+            "Sci-Fi",
+            "Action"
+          ],
           "bookType": "Interactive Serial",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -456,7 +581,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -465,7 +594,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Drama", "Surreal"],
+          "genre": [
+            "Drama",
+            "Surreal"
+          ],
           "bookType": "Interactive Serial",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -481,7 +613,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -490,7 +626,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Action", "Sci-Fi"],
+          "genre": [
+            "Action",
+            "Sci-Fi"
+          ],
           "bookType": "Interactive Serial",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -506,7 +645,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -515,7 +658,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Guide", "Craft"],
+          "genre": [
+            "Guide",
+            "Craft"
+          ],
           "bookType": "Interactive Serial",
           "length": "Guide",
           "size": "SIZE: Interactive Serial",
@@ -531,7 +677,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         }
       ]
@@ -545,7 +695,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Action", "Fantasy"],
+          "genre": [
+            "Action",
+            "Fantasy"
+          ],
           "bookType": "Fanfiction",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -561,7 +714,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -570,7 +727,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Sci-Fi", "Horror"],
+          "genre": [
+            "Sci-Fi",
+            "Horror"
+          ],
           "bookType": "Fanfiction",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -586,7 +746,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -595,7 +759,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Sci-Fi", "Drama"],
+          "genre": [
+            "Sci-Fi",
+            "Drama"
+          ],
           "bookType": "Fanfiction",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -611,7 +778,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -620,7 +791,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Sci-Fi", "Action"],
+          "genre": [
+            "Sci-Fi",
+            "Action"
+          ],
           "bookType": "Fanfiction",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -636,7 +810,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -645,7 +823,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Horror", "Thriller"],
+          "genre": [
+            "Horror",
+            "Thriller"
+          ],
           "bookType": "Fanfiction",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -661,7 +842,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -670,7 +855,9 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Horror"],
+          "genre": [
+            "Horror"
+          ],
           "bookType": "Fanfiction",
           "length": "Short Story",
           "size": "SIZE: Interactive Serial",
@@ -686,7 +873,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -695,7 +886,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Post-Apocalyptic", "Sci-Fi"],
+          "genre": [
+            "Post-Apocalyptic",
+            "Sci-Fi"
+          ],
           "bookType": "Fanfiction",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -711,7 +905,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -720,7 +918,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Dark Fantasy", "Action"],
+          "genre": [
+            "Dark Fantasy",
+            "Action"
+          ],
           "bookType": "Fanfiction",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -736,7 +937,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -745,7 +950,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Fantasy", "Adventure"],
+          "genre": [
+            "Fantasy",
+            "Adventure"
+          ],
           "bookType": "Fanfiction",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -761,7 +969,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -770,7 +982,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Adventure", "Fantasy"],
+          "genre": [
+            "Adventure",
+            "Fantasy"
+          ],
           "bookType": "Fanfiction",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -786,7 +1001,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -795,7 +1014,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Sci-Fi", "Action"],
+          "genre": [
+            "Sci-Fi",
+            "Action"
+          ],
           "bookType": "Fanfiction",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -811,7 +1033,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -820,7 +1046,9 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Horror"],
+          "genre": [
+            "Horror"
+          ],
           "bookType": "Fanfiction",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -836,7 +1064,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -845,7 +1077,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Romance", "Action"],
+          "genre": [
+            "Romance",
+            "Action"
+          ],
           "bookType": "Fanfiction",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -861,7 +1096,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -870,7 +1109,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Action", "Fantasy"],
+          "genre": [
+            "Action",
+            "Fantasy"
+          ],
           "bookType": "Fanfiction",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -886,7 +1128,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -895,7 +1141,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Action", "Dark Fantasy"],
+          "genre": [
+            "Action",
+            "Dark Fantasy"
+          ],
           "bookType": "Fanfiction",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -911,7 +1160,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -920,7 +1173,9 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Survival Horror"],
+          "genre": [
+            "Survival Horror"
+          ],
           "bookType": "Fanfiction",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -936,7 +1191,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -945,7 +1204,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Sci-Fi", "Fantasy"],
+          "genre": [
+            "Sci-Fi",
+            "Fantasy"
+          ],
           "bookType": "Fanfiction",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -961,7 +1223,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -970,7 +1236,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Action", "Cyberpunk"],
+          "genre": [
+            "Action",
+            "Cyberpunk"
+          ],
           "bookType": "Fanfiction",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -986,7 +1255,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -995,7 +1268,10 @@
           "icon": "fa-solid fa-bolt exec-icon",
           "status": "offline",
           "title": "Root of a Giant Dream",
-          "genre": ["Action", "Comedy"],
+          "genre": [
+            "Action",
+            "Comedy"
+          ],
           "bookType": "Fanfiction",
           "length": "Serial",
           "size": "SIZE: Interactive Serial",
@@ -1011,7 +1287,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Read Online (Coming Soon)", "url": "#", "external": false }
+            {
+              "text": "Read Online (Coming Soon)",
+              "url": "#",
+              "external": false
+            }
           ]
         }
       ]
@@ -1025,7 +1305,10 @@
           "icon": "fa-regular fa-file-lines file-icon",
           "status": "offline",
           "title": "One Day",
-          "genre": ["Drama", "Time Loop"],
+          "genre": [
+            "Drama",
+            "Time Loop"
+          ],
           "bookType": "Serialized Novel",
           "length": "Novel",
           "size": "SIZE: Serialized Novel",
@@ -1041,7 +1324,11 @@
             "demoChars": 750
           },
           "links": [
-            { "text": "Preview (In Dev)", "url": "#", "external": false }
+            {
+              "text": "Preview (In Dev)",
+              "url": "#",
+              "external": false
+            }
           ]
         },
         {
@@ -1050,7 +1337,10 @@
           "icon": "fa-regular fa-file-lines file-icon",
           "status": "offline",
           "title": "Two Day",
-          "genre": ["Drama", "Time Loop"],
+          "genre": [
+            "Drama",
+            "Time Loop"
+          ],
           "bookType": "Serialized Novel",
           "length": "Novel",
           "size": "SIZE: Serialized Novel",
@@ -1063,116 +1353,4 @@
             "label": "Read Free",
             "epubUrl": "",
             "isDemo": false,
-            "demoChars": 750
-          },
-          "links": [
-            { "text": "Coming Soon", "url": "#", "external": false }
-          ]
-        },
-        {
-          "id": "futureday",
-          "fileName": "Future Day.ser (soon)",
-          "icon": "fa-regular fa-file-lines file-icon",
-          "status": "offline",
-          "title": "Future Day",
-          "genre": ["Sci-Fi", "Drama"],
-          "bookType": "Serialized Novel",
-          "length": "Novel",
-          "size": "SIZE: Serialized Novel",
-          "type": "TYPE: Upcoming",
-          "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
-          "alt": "Future Day Cover",
-          "synopsis": "Looking forward into speculative timelines within the series continuity.",
-          "freeRead": {
-            "enabled": false,
-            "label": "Read Free",
-            "epubUrl": "",
-            "isDemo": false,
-            "demoChars": 750
-          },
-          "links": [
-            { "text": "Coming Soon", "url": "#", "external": false }
-          ]
-        },
-        {
-          "id": "finalday",
-          "fileName": "Final Day.ser (soon)",
-          "icon": "fa-regular fa-file-lines file-icon",
-          "status": "offline",
-          "title": "Final Day",
-          "genre": ["Drama", "Thriller"],
-          "bookType": "Serialized Novel",
-          "length": "Novel",
-          "size": "SIZE: Serialized Novel",
-          "type": "TYPE: Upcoming",
-          "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
-          "alt": "Final Day Cover",
-          "synopsis": "The impending convergence point of the narrative sequence.",
-          "freeRead": {
-            "enabled": false,
-            "label": "Read Free",
-            "epubUrl": "",
-            "isDemo": false,
-            "demoChars": 750
-          },
-          "links": [
-            { "text": "Coming Soon", "url": "#", "external": false }
-          ]
-        },
-        {
-          "id": "judgementday",
-          "fileName": "Judgement Day.ser (soon)",
-          "icon": "fa-regular fa-file-lines file-icon",
-          "status": "offline",
-          "title": "Judgement Day",
-          "genre": ["Drama", "Speculative"],
-          "bookType": "Serialized Novel",
-          "length": "Novel",
-          "size": "SIZE: Serialized Novel",
-          "type": "TYPE: Upcoming",
-          "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
-          "alt": "Judgement Day Cover",
-          "synopsis": "The concluding chapter and resolution of the overarching series arc.",
-          "freeRead": {
-            "enabled": false,
-            "label": "Read Free",
-            "epubUrl": "",
-            "isDemo": false,
-            "demoChars": 750
-          },
-          "links": [
-            { "text": "Coming Soon", "url": "#", "external": false }
-          ]
-        },
-        {
-          "id": "yesterday_side_story",
-          "fileName": "Yesterday.ser (soon)",
-          "icon": "fa-regular fa-file-lines file-icon",
-          "status": "offline",
-          "title": "Yesterday (Side Story)",
-          "genre": ["Drama", "Side Story"],
-          "bookType": "Serialized Novel",
-          "length": "Side Story",
-          "size": "SIZE: Serialized Novel",
-          "type": "TYPE: Upcoming",
-          "img": "img/file_000000004dc8722f8f519e5ad8b4e424.png",
-          "alt": "Yesterday Cover",
-          "synopsis": "A side story exploring events surrounding the sequence.",
-          "freeRead": {
-            "enabled": false,
-            "label": "Read Free",
-            "epubUrl": "",
-            "isDemo": false,
-            "demoChars": 750
-          },
-          "links": [
-            { "text": "Coming Soon", "url": "#", "external": false }
-          ]
-        }
-      ]
-    }
-  ]
-}
-```[cite: 7]
-
-When you're ready for the next file, let me know whether you want `library.css`, `library.html`, or the separate `reader.html`/`reader.css`.
+            "demoChars":
